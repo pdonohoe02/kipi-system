@@ -308,3 +308,7 @@ def test_the_brief_holds_no_ledger_import(brief):
     src = BRIEF_PATH.read_text(encoding="utf-8")
     assert not re.search(r"^\s*(from|import)\s+.*\bledger\b", src, re.M)
     assert "sys.path" not in src
+
+
+def test_ask6811_planted_red():
+    assert False, "ASK-6811 planted red: the nightly must catch this"
